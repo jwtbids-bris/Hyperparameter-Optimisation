@@ -1,0 +1,14 @@
+{
+  "trial_id": 443,
+  "config": {
+    "trial_id": 443,
+    "num_conv": 2,
+    "num_fc": 2,
+    "num_filters": 16,
+    "batch_size": 64,
+    "lr": 0.01,
+    "l2_param": 1e-05
+  },
+  "val_acc": 0.5256,
+  "runtime_sec": 21.248600721359253
+}

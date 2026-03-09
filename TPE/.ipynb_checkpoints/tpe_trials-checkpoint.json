@@ -1,0 +1,47 @@
+[
+  {
+    "trial_id": 0,
+    "config": {
+      "trial_id": 0,
+      "num_conv": 1,
+      "num_fc": 2,
+      "num_filters": 40,
+      "batch_size": 64,
+      "lr": 0.002481624443014984,
+      "l2_param": 1.542960100551973e-05
+    },
+    "val_acc": 0.9833333333333333,
+    "val_loss": 0.04696306943893433,
+    "runtime_sec": 15.498706579208374
+  },
+  {
+    "trial_id": 1,
+    "config": {
+      "trial_id": 1,
+      "num_conv": 2,
+      "num_fc": 2,
+      "num_filters": 78,
+      "batch_size": 256,
+      "lr": 0.0037336070725030317,
+      "l2_param": 1.8039615030067847e-05
+    },
+    "val_acc": 0.9833333333333333,
+    "val_loss": 0.034011757175127666,
+    "runtime_sec": 18.555274724960327
+  },
+  {
+    "trial_id": 2,
+    "config": {
+      "trial_id": 2,
+      "num_conv": 2,
+      "num_fc": 1,
+      "num_filters": 35,
+      "batch_size": 32,
+      "lr": 0.0019396806804067653,
+      "l2_param": 0.00044210276038027994
+    },
+    "val_acc": 1.0,
+    "val_loss": 0.018176989760249854,
+    "runtime_sec": 23.931349992752075
+  }
+]

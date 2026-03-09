@@ -1,0 +1,14 @@
+{
+  "trial_id": 402,
+  "config": {
+    "trial_id": 402,
+    "num_conv": 1,
+    "num_fc": 1,
+    "num_filters": 30,
+    "batch_size": 256,
+    "lr": 0.00010874905431571792,
+    "l2_param": 1.5164037100937505e-05
+  },
+  "val_acc": 0.648,
+  "runtime_sec": 14.769441843032837
+}

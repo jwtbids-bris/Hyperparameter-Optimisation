@@ -1,0 +1,9 @@
+{
+  "trial_id": 747,
+  "num_conv": 1,
+  "num_fc": 2,
+  "num_filters": 27,
+  "batch_size": 32,
+  "lr": 0.004723753809326978,
+  "l2_param": 8.83080588352992e-05
+}

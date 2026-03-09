@@ -1,0 +1,14 @@
+{
+  "trial_id": 755,
+  "config": {
+    "trial_id": 755,
+    "num_conv": 1,
+    "num_fc": 1,
+    "num_filters": 24,
+    "batch_size": 256,
+    "lr": 0.0015193929854752206,
+    "l2_param": 0.0007700906167340379
+  },
+  "val_acc": 0.6562,
+  "runtime_sec": 3.8975958824157715
+}

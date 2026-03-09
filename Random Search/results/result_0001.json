@@ -1,0 +1,14 @@
+{
+  "trial_id": 1,
+  "config": {
+    "trial_id": 1,
+    "num_conv": 2,
+    "num_fc": 2,
+    "num_filters": 57,
+    "batch_size": 256,
+    "lr": 0.001982922633126171,
+    "l2_param": 3.418694662491267e-05
+  },
+  "val_acc": 0.7104,
+  "runtime_sec": 17.355531930923462
+}
